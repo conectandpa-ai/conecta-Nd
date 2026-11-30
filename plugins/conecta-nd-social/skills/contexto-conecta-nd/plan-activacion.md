@@ -27,7 +27,7 @@ Crear un repositorio **privado** en GitHub, por ejemplo `conecta-nd-social`, con
 Así, cada sesión en la nube que abras con ese repositorio arranca con todo: contexto, agente, plan e historial de cambios.
 
 ## Paso 2. Chat de Claude Code (en la nube) para social media
-1. Abre una sesión nueva en claude.ai/code con el entorno **Default** y el repositorio `conecta-nd-social`.
+1. Abre una sesión nueva en claude.ai/code con el entorno **Default** y el repositorio `conecta-Nd`.
 2. Escribe: `usa el agente community-manager y arranca la Fase 0`.
 3. La primera vez, configura dos cosas:
    - `/claude-video-vision:setup-video-vision`: elige Whisper local (gratis) o una clave de Gemini.
@@ -59,4 +59,4 @@ Cowork no usa el script de arranque. Hay que darle las herramientas por otro lad
 - Precios vigentes y forma de reserva y pago.
 - 3 Reels propios para la voz.
 - 5 cuentas de referencia (competencia o inspiración).
-- Decidir si crear el repositorio privado `conecta-nd-social` (paso 1).
+- Decidir si crear el repositorio privado (hecho: conectandpa-ai/conecta-Nd).
