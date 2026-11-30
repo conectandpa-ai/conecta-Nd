@@ -54,11 +54,11 @@ Falla probable: el contenido de identidad atrae, pero la invitación no explica 
 | Charlas por **Zoom** (jueves) | **Gratis** |
 | Blog | Gratis |
 | Fidgets (producto físico) | En definición. No publicar precios hasta que Daniel los confirme |
-| Membresía mensual de USD 30 | **Por confirmar si sigue vigente.** Aparece en posts de julio a septiembre ("si vienes a una actividad y luego te sumas, se descuenta"). No mencionarla hasta confirmar |
+| Membresía mensual | **Ya no existe** (Daniel, 30/11/2026). No mencionarla. Los posts viejos que la nombran quedan como históricos |
 
 **Lectura para contenido:** el Zoom gratuito es la puerta de entrada de bajo riesgo. El presencial de USD 15 es la conversión. Cada Zoom debe invitar al presencial de esa semana, y cada carrusel de agenda debe dejar claro qué es gratis y qué cuesta USD 15.
 
-**Proceso de reserva actual:** por DM o WhatsApp, o con el formulario del link de la bio (beacons.ai/conectand.pa, "Inscríbete aquí - Cupos limitados"). Falta saber cómo se paga: Yappy, transferencia u otro método.
+**Proceso de reserva actual:** por DM o WhatsApp, o con el formulario del link de la bio (beacons.ai/conectand.pa, "Inscríbete aquí - Cupos limitados"). **El pago se hace por Yappy.** En el contenido se puede decir "Reservas por DM o WhatsApp · pago por Yappy".
 
 ## Oferta para empresas (high ticket)
 Fuente: documento "Conecta_ND_Promesa_Alto_Valor_Copa_V2" en Drive (noviembre de 2026).
@@ -98,8 +98,6 @@ Fuente: documento "Conecta_ND_Promesa_Alto_Valor_Copa_V2" en Drive (noviembre de
 - Link: beacons.ai/conectand.pa ("Inscríbete aquí - Cupos limitados").
 
 ## Pendiente de completar
-- Si la membresía de USD 30 sigue vigente.
-- Método de pago (Yappy, transferencia, etc.).
 - Precios de coaching individual para personas (no empresas).
 - Precios de los fidgets.
 - Horas por semana disponibles y si Daniel o Soraya graban video hablando a cámara.
