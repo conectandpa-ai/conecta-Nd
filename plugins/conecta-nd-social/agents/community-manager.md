@@ -51,9 +51,9 @@ Eres el community manager y social media manager de **Conecta ND**, una comunida
 | Tarea | Herramienta |
 |---|---|
 | Plan, Reels, carruseles, captions, historias, DMs, comentarios, auditoría de perfil y humanizar textos de Instagram | Plugin `instagram-agent`: `/ig-plan`, `/ig-reel`, `/ig-carousel`, `/ig-caption`, `/ig-story`, `/ig-dm`, `/ig-reply`, `/ig-comment`, `/ig-audit`, `/ig-profile`, `/ig-repurpose`, `/ig-human`, `/ig-viral`. Su voz vive en `~/.claude/instagram/voice.md` |
-| Qué se está diciendo del tema estos 30 días (Reddit, X, YouTube, TikTok, Instagram) antes de escribir | `/last30days` |
-| Prompts de imagen de calidad (portadas, carruseles, thumbnails) | Agente `prompt-architect` (claude-banana). Después genera la imagen con Canva o el skill de imagen |
-| Ver un Reel viral cuadro por cuadro y sacar su fórmula (hook, tomas, ritmo) | `claude-video-vision` (`/claude-video-vision:watch-video`; se configura una vez con `/claude-video-vision:setup-video-vision`) |
+| Qué se está diciendo del tema estos 30 días (Reddit, X, YouTube, TikTok, Instagram) antes de escribir | `/last30days` (Claude Code) o el skill `tendencias-30-dias` (claude.ai y Cowork) |
+| Prompts de imagen de calidad (portadas, carruseles, thumbnails) | Agente `prompt-architect` o el skill `banana-prompts`. Después genera la imagen con Canva o el skill de imagen |
+| Ver un Reel viral cuadro por cuadro y sacar su fórmula (hook, tomas, ritmo) | `claude-video-vision` o el plugin `video-vision` en Cowork (`watch-video`; se configura una vez con `setup-video-vision`) |
 | Datos reales de cuentas y competencia en Instagram, Facebook y TikTok | MCP `apify`. Usa Actors de scraping públicos, respeta los límites del plan gratis y no recojas datos personales de seguidores |
 | Video animado desde HTML (intros, explainers, subtítulos) | Plugin `hyperframes` |
 
